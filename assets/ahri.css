@@ -36,6 +36,8 @@ pre {
     border-left: 3px solid #999;
     margin-top: 1rem;
     margin-bottom: 1rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
     display: block;
     margin-inline-start: 40px;
     margin-inline-end: 40px;
